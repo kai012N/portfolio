@@ -4,17 +4,31 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jason — Portfolio</title>
-  <meta name="description" content="Jason 的作品集。工業設計 × 程式碼,從一個酷炫的視覺封面開始。" />
+  <meta name="description" content="Jason 的作品集。創意如水——一滴水落入湖面,盪開一整圈漣漪。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Noto+Serif+TC:wght@200;300;400&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <main class="hero">
-    <canvas id="bg" aria-hidden="true"></canvas>
-    <div class="hero-content">
-      <p class="kicker">PORTFOLIO · WORK IN PROGRESS</p>
-      <h1>Jason</h1>
-      <p class="subtitle">工業設計 × 程式碼 —— 酷炫的封面,正在路上。</p>
+  <main class="scene" id="scene">
+    <canvas id="water" aria-hidden="true"></canvas>
+
+    <!-- 俯視視角的水滴:從鏡頭前落向水面,所以是由大縮小 -->
+    <div class="drop" id="drop" aria-hidden="true"></div>
+
+    <div class="copy">
+      <p class="kicker">PORTFOLIO</p>
+      <h1>JASON</h1>
+      <p class="subtitle">工業設計 × 程式碼</p>
     </div>
+
+    <aside class="tategaki">創意如水<span class="seal">J</span></aside>
+
+    <p class="hint">點一下水面,留下你的漣漪</p>
   </main>
   <script src="js/main.js"></script>
 </body>
